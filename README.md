@@ -10,7 +10,7 @@ Aplikasi perpustakaan berbasis web untuk mengelola data buku, anggota, dan pemin
 
 ## Teknologi
 - Laravel (Blade)
-- PHP [versi]
+- PHP 
 - MySQL
 
 ## Cara Menjalankan
